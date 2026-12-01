@@ -13,10 +13,10 @@ This plugin allows Claude Code users to install everything — Skills + MCP serv
 ## 🚀 Features
 
 ### ✅ Fully packaged Notion Skills
-Includes 12 Skills from the [Notion Cookbook](https://github.com/makenotion/notion-cookbook/tree/main/skills/mcp-clients):
+Includes 13 Skills from the [Notion Cookbook](https://github.com/makenotion/notion-cookbook/tree/main/skills/mcp-clients):
 
 - **Database designer** — Design Notion databases
-- **Meeting intelligence** — Prepare meetings and follow-ups
+- **Meeting prep** — Prepare meetings and follow-ups
 - **Research documentation** — Research and write cited docs
 - **Spec to implementation** — Turn specs into plans and tasks
 - **Weekly project digest** — Summarize progress, blockers, and next steps
@@ -24,6 +24,7 @@ Includes 12 Skills from the [Notion Cookbook](https://github.com/makenotion/noti
 - **Create my team handbook** — Organize team knowledge and procedures
 - **Knowledge capture** — Turn conversations into reusable docs
 - **Organize my semester** — Keep courses, notes, and deadlines together
+- **Plan and track work** — Start plans, adjust schedules, and run progress check-ins
 - **Plan marketing campaigns** — Organize campaigns, content, and production
 - **Set up my project** — Create a project home with tasks and docs
 - **Set up Notion** — Connect Notion and get started
